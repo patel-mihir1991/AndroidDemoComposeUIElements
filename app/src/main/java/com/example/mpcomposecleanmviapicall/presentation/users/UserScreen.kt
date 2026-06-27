@@ -1,5 +1,6 @@
 package com.example.mpcomposecleanmviapicall.presentation.users
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -19,11 +20,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.navigation.NavController
 import com.example.mpcomposecleanmviapicall.domain.model.User
+import com.example.mpcomposecleanmviapicall.presentation.navigation.Routes
 
 
 @Composable
 fun UserScreen(
+    navController: NavController,
     viewModel: UserViewModel = hiltViewModel(),
 ){
     val state  by viewModel.state.collectAsState()
@@ -33,7 +37,9 @@ fun UserScreen(
     }
 
     Box(
-        modifier = Modifier.fillMaxSize().padding(top = 20.dp)
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(top = 20.dp)
     ){
         when{
             state.isLoading ->{
@@ -49,22 +55,29 @@ fun UserScreen(
             else ->{
                 LazyColumn {
                     items(state.users) {user->
-                        UserItem(user)
+                        UserItem(user,
+                            onClick = {
+                                navController.navigate(Routes.userDetail(user.id.toString()))
+                            })
                     }
                 }
             }
         }
     }
-
 }
 
 @Composable
 fun UserItem(
-    user: User
+    user: User,
+    onClick: (User) -> Unit
 ){
     Card(
-        modifier = Modifier.fillMaxWidth()
+        modifier = Modifier
+            .fillMaxWidth()
             .padding(8.dp)
+            .clickable {
+                onClick(user)
+            }
     ) {
         Column(
             modifier = Modifier.padding(16.dp)

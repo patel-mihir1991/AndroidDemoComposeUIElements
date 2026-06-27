@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.mpcomposecleanmviapicall.presentation.navigation.AppNavigation
 import com.example.mpcomposecleanmviapicall.presentation.users.UserScreen
 import com.example.mpcomposecleanmviapicall.ui.theme.MPComposeCleanMVIAPICallTheme
 import dagger.hilt.android.AndroidEntryPoint
@@ -22,7 +23,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MPComposeCleanMVIAPICallTheme {
-                UserScreen()
+                AppNavigation()
             }
         }
     }
