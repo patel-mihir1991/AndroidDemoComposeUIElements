@@ -3,6 +3,6 @@
 
 ## Author
 
-Mihirkumar Patel
+Mihir Patel
 
-Android Developer | Kotlin | Jetpack Compose | Clean Architecture
+Android Developer | Kotlin | Jetpack Compose | MVI | MVVM | Clean Architecture
