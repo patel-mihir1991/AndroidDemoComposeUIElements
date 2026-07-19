@@ -1,4 +1,4 @@
-package com.example.mpcomposecleanmviapicall.ui.theme
+package com.example.demo.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

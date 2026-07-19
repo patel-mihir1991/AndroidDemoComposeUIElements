@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MPComposeCleanMVIAPICall"
+rootProject.name = "AndroidAppDemoApp"
 include(":app")

@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mpcomposecleanmviapicall"
+    namespace = "com.app.demo"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.mpcomposecleanmviapicall"
+        applicationId = "com.app.demo"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
