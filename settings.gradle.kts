@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AndroidAppDemoApp"
+rootProject.name = "AndroidAppDemoAppComposeUI"
 include(":app")
