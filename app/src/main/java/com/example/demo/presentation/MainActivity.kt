@@ -4,7 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import com.example.demo.presentation.ui.user.UserScreen
+import com.example.demo.presentation.ui.element.ComposeElement
 import com.example.demo.ui.theme.DemoAppTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -15,7 +15,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             DemoAppTheme {
-                UserScreen()
+                //UserScreen()
+                ComposeElement()
             }
         }
     }

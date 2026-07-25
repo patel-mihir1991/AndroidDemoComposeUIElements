@@ -5,7 +5,6 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class NetworkModuleTest{
-
     @Test
     fun testRetrofit(){
         val retrofit = NetworkModule.provideRetrofit()
